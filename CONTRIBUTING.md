@@ -1,11 +1,19 @@
-# Katkıda Bulunma Rehberi
+# 🤝 STRATEJİK KATKI YÖNERGESİ (CONTRIBUTING)
 
-Projeye katkıda bulunmak isterseniz, lütfen aşağıdaki adımları takip edin:
+5G Konumlandırma Sistemleri projesine hoş geldiniz, Operatör. Bu depo, topluluk odaklı mükemmeliyet vizyonuyla geliştirilmektedir. Katkılarınız, sistemin hassasiyetini ve güvenilirliğini artıracaktır.
 
-1. Bu depoyu (repository) fork edin.
-2. Yeni bir özellik veya düzeltme için bir dal (branch) oluşturun (`git checkout -b ozellik/yeni-ozellik`).
-3. Yaptığınız değişiklikleri commit edin (`git commit -m 'Yeni özellik eklendi'`).
-4. Dalınızı (branch) push edin (`git push origin ozellik/yeni-ozellik`).
-5. Bir Pull Request oluşturun.
+## 🎖️ Operasyon Kurallarımız
 
-Lütfen kod standartlarına uyduğunuzdan ve testleri çalıştırdığınızdan emin olun.
+1.  **Kod Kalitesi:** Lütfen [PEP 8](https://peps.python.org/pep-0008/) standartlarına sadık kalın. Kodunuz, bir müneccim hassasiyetinde olmalı.
+2.  **Dallar (Branches):** Yeni özellikler için `feat/`, hata düzeltmeleri için `fix/` ön eklerini kullanın. Örn: `feat/tdoa-engine`.
+3.  **Pull Request:** PR açıklamalarınızda yapılan değişikliklerin "Neden" ve "Nasıl" olduğunu detaylandırın. 
+4.  **Hata Raporlama:** Bir anomali tespit ederseniz, 'Issues' sekmesinden log kayıtları ile birlikte bildirin.
+
+## 🛠️ Geliştirme Akışı
+
+*   Depoyu forklift (fork) edin.
+*   Yerel bir geliştirme ortamı kurun.
+*   Testlerinizi (varsa) başarıyla tamamlayın.
+*   Yeni bir keşif görevi (PR) başlatın.
+
+**Unutmayın:** Küçük bir optimizasyon, büyük bir konumlandırma hatasını düzeltebilir!
