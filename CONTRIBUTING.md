@@ -1,19 +1,29 @@
-# 🤝 STRATEJİK KATKI YÖNERGESİ (CONTRIBUTING)
+# 🤝 Katkı Yönergesi (Contributing)
 
-5G Konumlandırma Sistemleri projesine hoş geldiniz, Operatör. Bu depo, topluluk odaklı mükemmeliyet vizyonuyla geliştirilmektedir. Katkılarınız, sistemin hassasiyetini ve güvenilirliğini artıracaktır.
+5G Konumlandırma Sistemleri projesine hoş geldiniz! Bu proje, topluluk katkılarıyla büyüyen açık kaynaklı bir çalışmadır. Aşağıdaki yönergeler, katkı sürecini herkes için daha verimli hale getirmeyi amaçlamaktadır.
 
-## 🎖️ Operasyon Kurallarımız
+## 🚀 Nasıl Katkıda Bulunabilirim?
 
-1.  **Kod Kalitesi:** Lütfen [PEP 8](https://peps.python.org/pep-0008/) standartlarına sadık kalın. Kodunuz, bir müneccim hassasiyetinde olmalı.
-2.  **Dallar (Branches):** Yeni özellikler için `feat/`, hata düzeltmeleri için `fix/` ön eklerini kullanın. Örn: `feat/tdoa-engine`.
-3.  **Pull Request:** PR açıklamalarınızda yapılan değişikliklerin "Neden" ve "Nasıl" olduğunu detaylandırın. 
-4.  **Hata Raporlama:** Bir anomali tespit ederseniz, 'Issues' sekmesinden log kayıtları ile birlikte bildirin.
+### Hata Bildirimi
+Karşılaştığınız hataları veya eksiklikleri GitHub "Issues" sekmesi üzerinden bildirebilirsiniz. Lütfen hatayı yeniden oluşturmak için gerekli adımları ve ortam bilgilerinizi eklemeyi unutmayın.
 
-## 🛠️ Geliştirme Akışı
+### Geliştirme Süreci
+1.  **Fork:** Projeyi kendi hesabınıza fork'layın.
+2.  **Branch:** Yeni bir özellik veya düzeltme için yeni bir dal (branch) oluşturun: `git checkout -b ozellik/yeni-algoritma` veya `git checkout -b fix/hata-duzeltme`.
+3.  **Kodlama:** Değişikliklerinizi yapın. Kodunuzun okunabilir ve anlaşılır olmasına özen gösterin (PEP 8 standartları önerilir).
+4.  **Test:** Yaptığınız değişikliklerin mevcut yapıyı bozmadığından emin olun. Varsa testleri çalıştırın.
+5.  **Commit:** Açıklayıcı commit mesajları kullanın: `git commit -m "Eklendi: AoA algoritması için yeni fonksiyon"`
+6.  **Push:** Dalınızı kendi deponuza gönderin: `git push origin ozellik/yeni-algoritma`
+7.  **Pull Request (PR):** Orijinal depoya bir Pull Request açın. PR açıklamasında yaptığınız değişiklikleri detaylandırın.
 
-*   Depoyu forklift (fork) edin.
-*   Yerel bir geliştirme ortamı kurun.
-*   Testlerinizi (varsa) başarıyla tamamlayın.
-*   Yeni bir keşif görevi (PR) başlatın.
+## 📝 Kodlama Standartları
 
-**Unutmayın:** Küçük bir optimizasyon, büyük bir konumlandırma hatasını düzeltebilir!
+- **Dil:** Kod içi yorumlar ve dokümantasyon için Türkçe veya İngilizce kullanabilirsiniz (proje genelinde tutarlılık önemlidir).
+- **Tip İpuçları (Type Hints):** Fonksiyon parametreleri ve dönüş değerleri için tip ipuçları kullanmaya özen gösterin.
+- **Docstrings:** Her modül, sınıf ve fonksiyon için açıklayıcı docstring'ler ekleyin.
+
+## ⚖️ Davranış Kuralları
+
+Lütfen diğer geliştiricilere karşı saygılı ve yapıcı olun. Açık kaynak felsefesine uygun olarak bilgi paylaşımını ve işbirliğini destekliyoruz.
+
+Katkılarınız için teşekkürler!
